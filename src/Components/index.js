@@ -1,20 +1,20 @@
 import Navbar from "./Navbar";
 import Billing from "./Billing";
-import Navbar from "./Business";
-import Navbar from "./Button";
-import Navbar from "./CTA";
-import Navbar from "./CardDeal";
-import Navbar from "./Footer";
-import Navbar from "./Hero";
-import Navbar from "./Stats";
-import Navbar from "./Testimonials";
+import Business from "./Business";
+import Button from "./Button";
+import CTA from "./CTA";
+import CardDeal from "./CardDeal";
+import Footer from "./Footer";
+import Hero from "./Hero";
+import Stats from "./Stats";
+import Testimonials from "./Testimonials";
 
 export {
+  Button,
   Navbar,
   Billing,
   CardDeal,
   Business,
-  Clients,
   CTA,
   Stats,
   Footer,
